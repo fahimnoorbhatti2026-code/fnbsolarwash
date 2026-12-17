@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fahimnoorbhatti2026-code.github.io/fnbsolarwash/sitemap.xml
