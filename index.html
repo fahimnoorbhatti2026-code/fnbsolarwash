@@ -66,6 +66,9 @@
     .hero-visual .pill,.hero-visual h2,.hero-visual p,.hero-visual span,.hero-visual strong{color:#fff}
     .hero-visual .pill{background:rgba(255,255,255,.14)}
     .hero-visual h2 span{display:inline-block;padding:0 10px;border-radius:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);color:#fff}
+    .video-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:760px;margin:0 auto}
+    .video-card{padding:14px}
+    .video-frame{width:100%;aspect-ratio:9/16;max-height:620px;border:0;border-radius:20px;background:#0f1720;display:block}
     section{padding:42px 0} .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
     .section-head h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.08;letter-spacing:-.03em}
     .services{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -318,6 +321,24 @@
           <article class="card"><h3>2. Get confirmation</h3><p>Confirm pricing, timing, and service plan.</p></article>
           <article class="card"><h3>3. Service visit</h3><p>The cleaning visit is scheduled for your Karachi location.</p></article>
           <article class="card"><h3>4. Stay connected</h3><p>Return later for repeat or routine cleaning support.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Watch Our Work</h2></div>
+          <p>See FNB Solar Wash in action and follow our YouTube channel for more updates.</p>
+        </div>
+        <div class="video-grid">
+          <article class="card video-card">
+            <iframe class="video-frame" src="https://www.youtube.com/embed/Qh-9mrvDNIE" title="FNB Solar Wash YouTube Short" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <div class="contact-actions" style="margin-top:16px">
+              <a class="btn btn-primary" href="https://www.youtube.com/shorts/Qh-9mrvDNIE" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> Watch on YouTube</a>
+              <a class="btn btn-secondary" href="https://www.youtube.com/@fahimnoorbhatti8211/videos" target="_blank" rel="noopener">More Videos</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
