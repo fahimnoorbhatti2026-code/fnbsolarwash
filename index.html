@@ -184,6 +184,22 @@
     .difference-copy{padding:24px}
     .difference-copy h3{margin-bottom:10px}
     .difference-copy p{margin-bottom:8px}
+
+    .brand-experience{padding:34px 0 42px}
+    .brand-experience .section-head{margin-bottom:20px}
+    .brand-logo-showcase{display:grid;gap:18px}
+    .brand-logo-rail{position:relative;overflow:hidden;padding:16px 0;border-radius:24px;background:#fff;border:1px solid rgba(15,118,110,.10);box-shadow:var(--shadow)}
+    .brand-logo-rail::before,.brand-logo-rail::after{content:"";position:absolute;top:0;bottom:0;width:48px;z-index:2;pointer-events:none}
+    .brand-logo-rail::before{left:0;background:linear-gradient(90deg,#fff,rgba(255,255,255,0))}
+    .brand-logo-rail::after{right:0;background:linear-gradient(270deg,#fff,rgba(255,255,255,0))}
+    .brand-logo-track{display:flex;align-items:center;gap:16px;width:max-content;animation:brand-logo-scroll 48s linear infinite}
+    .brand-logo-rail:hover .brand-logo-track{animation-play-state:paused}
+    .brand-logo-item{width:104px;height:88px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;padding:12px;border-radius:18px;background:#fff;border:1px solid rgba(23,33,43,.09)}
+    .brand-logo-item.wide{width:150px}
+    .brand-logo-item img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+    @keyframes brand-logo-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){.brand-logo-track{animation:none}}
+
     input,select,textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font:inherit}
     textarea{min-height:140px;resize:vertical}
     label{display:block;font-weight:600;margin-bottom:8px}
@@ -218,6 +234,7 @@
           <li><a href="#packages">Packages</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#project-videos">Projects</a></li>
+          <li><a href="#brand-experience">Brands</a></li>
           <li><a href="#social-media">Social</a></li>
           <li><a href="#contact">Contact</a></li>
           <li><a class="nav-cta nav-price" href="#price-packages"><i class="fa-solid fa-tags"></i> Price</a></li>
@@ -440,6 +457,88 @@
               Your browser does not support the video tag.
             </video>
             <h3>Before and After</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="brand-experience" class="brand-experience">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Selected Brands &amp; Design Projects</h2></div>
+          <p>A selection from Fahim's wider multimedia and design portfolio, showcasing previous brand and project references. These are not presented as FNB Solar Wash customers.</p>
+        </div>
+        <div class="brand-logo-showcase">
+          <article class="brand-logo-rail" aria-label="Selected client and company brand logos">
+            <div class="brand-logo-track">
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/10429338_829937383734959_4519542481193723924_n.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/a.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/b.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/c.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/d.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/e.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/f.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/g.JPG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/h.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/i.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/j.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/k.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/l.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/l8.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/m.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/n.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/o.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/p.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/q.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/r.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/s.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/t.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/u.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/v.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/10429338_829937383734959_4519542481193723924_n.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/a.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/b.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/c.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/d.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/e.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/f.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/g.JPG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/h.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/i.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/j.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/k.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/l.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/l8.jpg" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/m.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/n.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/o.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/p.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/q.PNG" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/r.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/s.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/t.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/u.png" alt="Selected company or client brand logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/clients/v.png" alt="Selected company or client brand logo" loading="lazy"></div>
+            </div>
+          </article>
+          <article class="brand-logo-rail" aria-label="Selected design project and campaign logos">
+            <div class="brand-logo-track" style="animation-direction:reverse">
+              <div class="brand-logo-item wide"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/Veet-Miss-Super-Model-Contest-III-logo-1024x585.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/alkaram.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/bonanza.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/ecd1bf4aa8781e0e4761106cebffce16.jpg" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item wide"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/efd37122b6dece995bec2b60d167da5d.jpg" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/engro.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/rrient.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item wide"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/Veet-Miss-Super-Model-Contest-III-logo-1024x585.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/alkaram.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/bonanza.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/ecd1bf4aa8781e0e4761106cebffce16.jpg" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item wide"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/efd37122b6dece995bec2b60d167da5d.jpg" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/engro.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+              <div class="brand-logo-item"><img src="https://fahimsalescoordinator-dot.github.io/portfolio/Projects/rrient.png" alt="Selected design project or campaign logo" loading="lazy"></div>
+            </div>
           </article>
         </div>
       </div>
