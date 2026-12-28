@@ -625,5 +625,55 @@
     showSlide(0);startSlider();
 
   </script>
+
+<!-- FNB_PRESSURE_WASH_SOUND_V1: FNB Solar Wash water-spray / pressure-washer ambience -->
+<style>
+  #fnb-sound-toggle{position:fixed;right:22px;bottom:88px;z-index:99999;border:0;border-radius:999px;padding:12px 16px;background:#0f766e;color:#fff;font:700 14px/1.2 Arial,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.22);cursor:pointer}
+  #fnb-sound-toggle:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+  @media(max-width:560px){#fnb-sound-toggle{right:16px;bottom:158px}}
+</style>
+<button id="fnb-sound-toggle" type="button" aria-pressed="false" aria-label="Turn water washing sound on">🔇 Sound Off</button>
+<script>
+(()=> {
+  const button=document.getElementById("fnb-sound-toggle");
+  if(!button)return;
+  let ctx=null,gain=null,source=null,enabled=false;
+  async function turnOn(){
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC){button.textContent="Audio unavailable";return;}
+    if(!ctx){
+      ctx=new AC();
+      const length=ctx.sampleRate*4;
+      const buffer=ctx.createBuffer(1,length,ctx.sampleRate);
+      const samples=buffer.getChannelData(0);
+      let low=0;
+      for(let i=0;i<length;i++){
+        const white=Math.random()*2-1;
+        low=low*.88+white*.12;
+        samples[i]=white*.72+low*.28;
+      }
+      source=ctx.createBufferSource();source.buffer=buffer;source.loop=true;
+      const highPass=ctx.createBiquadFilter();highPass.type="highpass";highPass.frequency.value=160;
+      const lowPass=ctx.createBiquadFilter();lowPass.type="lowpass";lowPass.frequency.value=3200;
+      const sprayTone=ctx.createBiquadFilter();sprayTone.type="peaking";sprayTone.frequency.value=950;sprayTone.Q.value=.8;sprayTone.gain.value=3;
+      gain=ctx.createGain();gain.gain.value=.0001;
+      source.connect(highPass);highPass.connect(lowPass);lowPass.connect(sprayTone);sprayTone.connect(gain);gain.connect(ctx.destination);
+      source.start();
+    }
+    await ctx.resume();
+    gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setTargetAtTime(.10,ctx.currentTime,.45);
+    enabled=true;button.textContent="🔊 Sound On";button.setAttribute("aria-pressed","true");button.setAttribute("aria-label","Turn water washing sound off");
+  }
+  function turnOff(){
+    if(ctx&&gain){gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setTargetAtTime(.0001,ctx.currentTime,.18);}
+    enabled=false;button.textContent="🔇 Sound Off";button.setAttribute("aria-pressed","false");button.setAttribute("aria-label","Turn water washing sound on");
+  }
+  button.addEventListener("click",()=>{if(enabled)turnOff();else turnOn().catch(()=>{button.textContent="Tap to enable sound";});});
+  window.addEventListener("load",()=>{turnOn().catch(()=>turnOff());},{once:true});
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden&&enabled&&ctx&&ctx.state==="suspended")ctx.resume().catch(()=>{});});
+})();
+</script>
+<!-- End FNB_PRESSURE_WASH_SOUND_V1 -->
+
 </body>
 </html>
