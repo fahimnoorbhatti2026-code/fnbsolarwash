@@ -150,6 +150,16 @@ img{max-width:100%}
  .hero-copy{padding:35px 6% 42px!important}
  .hero-slider-dots{right:16px;bottom:14px}
 }
+
+/* Google Maps location section */
+.map-section{padding:64px 5%;background:#f7faf9}
+.map-wrap{max-width:1150px;margin:28px auto 0;overflow:hidden;border-radius:18px;box-shadow:0 12px 32px rgba(15,23,42,.12);background:#fff}
+.map-wrap iframe{display:block;width:100%;height:390px;border:0}
+.map-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+.map-actions a{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:999px;background:#0f766e;color:#fff;text-decoration:none;font-weight:700}
+.map-actions a:hover{filter:brightness(.92)}
+@media(max-width:600px){.map-section{padding:44px 5%}.map-wrap iframe{height:300px}.map-actions a{width:100%;max-width:320px}}
+
 </style>
 </head>
 <body>
@@ -180,6 +190,26 @@ img{max-width:100%}
 <div class="step"><b>6</b><div class="emoji">🤝</div><strong>Happy Customer</strong><p>More power, lower bills and satisfaction.</p></div>
 </div></section>
 <section class="banner" id="gallery"><div><h2>DIRTY PANELS LOSE POWER!<br>KEEP THEM <span>CLEAN & EFFICIENT</span></h2><p>Professional Team　✦　Safe & Effective　✦　Affordable Prices</p><a class="btn" href="https://wa.me/923003732537">☏ Get a Free Quote</a></div><div class="beforeafter"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=400&q=80" alt="Solar panel cleaning before"><img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=400&q=80" alt="Clean solar panels after"></div></section>
+
+<section class="map-section section" id="google-map" aria-labelledby="map-heading">
+  <div class="section-heading">
+    <h2 class="heading" id="map-heading">FIND <span>FNB SOLAR WASH</span></h2>
+    <p>Serving homes and businesses across Karachi. View our Google Maps location or get directions before contacting us.</p>
+  </div>
+  <div class="map-wrap">
+    <iframe
+      title="FNB Solar Wash on Google Maps, Karachi"
+      src="https://www.google.com/maps?q=24.8961901,66.8538612&z=13&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <div class="map-actions">
+    <a href="https://www.google.com/maps/search/?api=1&query=FNBSOLARWASH%2C%20Karachi" target="_blank" rel="noopener noreferrer">Open FNB Solar Wash on Google Maps</a>
+  </div>
+</section>
+
 </main>
 <footer class="footer" id="contact"><div class="footgrid"><div><a class="brand" href="#"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDACAWGBwYFCAcGhwkIiAmMFA0MCwsMGJGSjpQdGZ6eHJmcG6AkLicgIiuim5woNqirr7EztDOfJri8uDI8LjKzsb/2wBDASIkJDAqMF40NF7GhHCExsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsbGxsb/wgARCABYAFoDASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAAAAMBAgQF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//aAAwDAQACEAMQAAAB+gAAAAAABzzK59KVZSOF0cLhWbNJyv5t8708+y7ttmvI7qVZs0nThOPH7vFvn3SdyuwvjtkujNNFAnO/Nzy6GZuy520BQAAAAAP/xAAiEAACAgAFBQEAAAAAAAAAAAABAgARAxASITEgIjJAQTD/2gAIAQEAAQUC9u9/yJl7qci9McSjrgxL6eTcBo3CurEZLZUYBUa8zws+nyXmbxtcQ9mdbryeSDqTyyIuAUuZErck3RLqmmLZMLRR08EYYncJZltKJnzqrK5Zlej/AP/EABsRAAICAwEAAAAAAAAAAAAAAAERACACECEw/9oACAEDAQE/Abk6dXFTKAdhCoovL//EABkRAAIDAQAAAAAAAAAAAAAAABEgAAECMP/aAAgBAgEBPwFw1QLmWp5//8QAIxAAAQMDAwUBAAAAAAAAAAAAAAERMRAgIQIwYRIiMkBQUf/aAAgBAQAGPwL5XSziOhq4ExOzwcMahMNYtJJp+EnkI62LsNY6TYq1ZL3pBB3KY2sel//EACMQAQACAgEDBAMAAAAAAAAAAAEAESExQRAgUUBhgaEwkdH/2gAIAQEAAT8h9WFp+OrmDEkR6Y01BIxf1Emk3As4PY4ITxWy4GB+GZPv4jippmmU5XBcA0ylEAoqbV7EuKpuxMsNweCDLMDCEBT+JUKae0uSxew+RMPpAro56CS2Rl1vHQdoQANvZmAIcD+4xZdzUFxMjLAizEMGZZ5eXgmTnH3283HLEbXcrRnp7NR7R8EATiEACju3sgtKkamo5KSyisANeg//2gAMAwEAAgADAAAAEAAAAAAADCwywFWsgYiE3s8D4ACWCiQAAAAAAP/EABsRAQEBAAMBAQAAAAAAAAAAAAEAERAhMSAw/9oACAEDAQE/EPvFyHTbFpwuEnQwjqBAbnDDDGZ8XgnlD7dPGz8f/8QAHBEBAAICAwEAAAAAAAAAAAAAAQARECEgMDFh/9oACAECAQE/EOZaJUplOCbNRHstitXgit1FriI8l/Or/8QAJRABAQACAgEDBAMBAAAAAAAAAREAITFBUSBhcRBAgaEwscHR/9oACAEBAAE/EPu0BtP42nh7S3ASK4LJW9dH0YlEpEMZqmu8IC2Bt5uGMfORH0IReDAgu6/rAGgFOY4/PYdGBpHSHli7+Ndm83gmVcPWNfg2c4xk7wJ7HoqDg77w7PYwy868/wDMH5h5xIBd8C+cTY/hcEBt8xnm7qQaxu1gv9YNKfUAJDsvOKQ/L/MqI7cGC4gKcoY4WA4H3yKdHlwaUwtC7IxlMmUyaadzAgB19WUAaF6xoS2R/uGbKtXFK0JXOcJIBgE1mx4wokUOsuVEYsOADBuh59KKCr2jZltVVDowRwGAcrHgJ8uJKn4JggwdTTk0QPSlI4xbFh8B0YHjSwPGVHZAYPnFTtJF4cWiI0B/WAQAe32H/9k=" alt="FNB Solar Wash logo" style="width:120px;height:80px;object-fit:contain"></a><p>FNB Solar Wash provides professional solar panel cleaning in Karachi for homes and businesses. Clean panels, better solar performance and dependable maintenance.</p></div><div><h4>QUICK LINKS</h4><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a></div><div><h4>OUR SERVICES</h4><a href="#services">Deep Cleaning</a><a href="#services">Super Cleaning</a><a href="#packages">Monthly Package</a><a href="#packages">Half Month Package</a><a href="#packages">Weekend Package</a></div><div><h4>CONTACT US</h4><a href="tel:+923003732537">☎ 0300 3732537</a><a href="mailto:fahimnoorb@gmail.com">✉ fahimnoorb@gmail.com</a><p>📍 Karachi, Pakistan</p><a class="btn" href="https://wa.me/923003732537">Chat on WhatsApp</a></div></div><div class="fnb-social" aria-label="Follow FNB Solar Wash on social media" style="display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;align-items:center"><strong style="margin-right:5px">Follow Us:</strong><a href="https://www.facebook.com/p/FNB-Solar-Panels-Cleaning-Services-61575639219320/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 9px;border-radius:50%;background:#0756a5;color:#fff;font-weight:800;font-size:14px;text-decoration:none">f</a><a href="https://www.instagram.com/p/DUml58qDC_H/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 9px;border-radius:50%;background:#0756a5;color:#fff;font-weight:800;font-size:14px;text-decoration:none">◎</a><a href="https://www.tiktok.com/@fahimnoorbhatti" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 9px;border-radius:50%;background:#0756a5;color:#fff;font-weight:800;font-size:14px;text-decoration:none">♪</a><a href="https://www.youtube.com/@fahimnoorbhatti8211/videos" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 9px;border-radius:50%;background:#0756a5;color:#fff;font-weight:800;font-size:14px;text-decoration:none">▶</a><a href="https://www.linkedin.com/company/fnb-solar-panels-cleaning-services/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 9px;border-radius:50%;background:#0756a5;color:#fff;font-weight:800;font-size:14px;text-decoration:none">in</a><a href="https://www.threads.com/@fahimnoorb" target="_blank" rel="noopener noreferrer" aria-label="Threads" title="Threads" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 9px;border-radius:50%;background:#0756a5;color:#fff;font-weight:800;font-size:14px;text-decoration:none">@</a></div><div class="copyright"><span>© 2026 FNB Solar Wash. All Rights Reserved.</span><span>Clean Panels. More Power. Lower Bills.</span></div></footer>
 <a class="float" href="https://wa.me/923003732537">WhatsApp Us</a>
